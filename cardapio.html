@@ -13,13 +13,14 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Cardápio digital da Padaria Aviapão — Hambúrgueres, lanches autorais, massas, pães, café selecionado e muito mais. Menu de Bordo com sabor de casa." />
+  <meta name="description" content="Cardápio digital da Padaria Aviapão em Taubaté: cafés, lanches, hambúrgueres, salgados, doces, refeições, bebidas e sorvetes." />
   <meta name="keywords" content="cardápio aviapão, hambúrguer taubaté, pão artesanal, fennec, jaguar, black hawk, pantera, cougar, padaria temática" />
   <title>Menu de Bordo — Padaria Aviapão</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>.produto-card:not(.lightbox-trigger) { cursor: default; }</style>
 </head>
 <body class="page-fade-in">
 
@@ -51,675 +52,493 @@
     <!-- PAGE HERO -->
     <section class="page-hero" aria-label="Catálogo de Delícias Aviapão">
       <p class="page-hero-label" aria-hidden="true">✦ Sabores que Elevam</p>
-      <h1>Catálogo de Delícias - Aviapão</h1>
-      <p>Pães quentinhos, lanches feitos na hora e a conveniência que você precisa no dia a dia!</p>
+      <h1>Menu de Bordo da Aviapão</h1>
+      <p>Autoatendimento 24 horas, todos os dias. Atendimento com equipe de segunda a sexta, das 7h às 17h.</p>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 1: Pães e Salgados
-    ═══════════════════════════════════════════════════════ -->
+    <section class="categoria-section reveal" aria-labelledby="cat-cafeteria">
+      <div class="categoria-header">
+        <div class="categoria-icon" aria-hidden="true">☕</div>
+        <h2 id="cat-cafeteria">Cafés e bebidas quentes</h2>
+        <div class="categoria-bar"></div>
+      </div>
+      <p style="margin-bottom:1rem;">Sirva-se e pague no caixa de autoatendimento usando o livreto de códigos de barras.</p>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-cafe-suave">
+          <div class="produto-card-body">
+            <h3>Café suave</h3>
+            <div class="produto-price">R$ 4,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-cafe-forte">
+          <div class="produto-card-body">
+            <h3>Café forte</h3>
+            <div class="produto-price">R$ 4,50</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-cafe-coado">
+          <div class="produto-card-body">
+            <h3>Café coado</h3>
+            <div class="produto-price">R$ 5,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-leite">
+          <div class="produto-card-body">
+            <h3>Leite</h3>
+            <div class="produto-price">R$ 6,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-pingado">
+          <div class="produto-card-body">
+            <h3>Pingado</h3>
+            <div class="produto-price">R$ 6,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-cafe-com-leite-tradicional">
+          <div class="produto-card-body">
+            <h3>Café com leite tradicional</h3>
+            <div class="produto-price">R$ 7,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-chocolate-quente">
+          <div class="produto-card-body">
+            <h3>Chocolate quente</h3>
+            <div class="produto-price">R$ 9,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-cappuccino">
+          <div class="produto-card-body">
+            <h3>Cappuccino</h3>
+            <div class="produto-price">R$ 10,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-mocaccino">
+          <div class="produto-card-body">
+            <h3>Mocaccino</h3>
+            <div class="produto-price">R$ 11,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-cappuccino-de-avela">
+          <div class="produto-card-body">
+            <h3>Cappuccino de avelã</h3>
+            <div class="produto-price">R$ 12,00</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="categoria-section reveal" aria-labelledby="cat-autorais">
+      <div class="categoria-header">
+        <div class="categoria-icon" aria-hidden="true">✈️</div>
+        <h2 id="cat-autorais">Lanches de padaria</h2>
+        <div class="categoria-bar"></div>
+      </div>
+      <p style="margin-bottom:1rem;">Peça no balcão: de segunda a sexta, das 7h às 17h.</p>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-pao-com-manteiga">
+          <div class="produto-card-body">
+            <h3>Pão com manteiga</h3>
+            <p>Natural ou na chapa.</p>
+            <div class="produto-price">R$ 4,90</div>
+          </div>
+        </article>
+        <article class="produto-card lightbox-trigger" id="prod-fennec" data-src="assets/prods/lanche_fennec_real.png" data-alt="Fennec">
+          <div class="produto-card-img"><img src="assets/prods/lanche_fennec_real.png" alt="Fennec" loading="lazy" /></div>
+          <div class="produto-card-body">
+            <h3>Fennec</h3>
+            <p>Pão francês, mussarela e requeijão.</p>
+            <div class="produto-price">R$ 7,90</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-misto">
+          <div class="produto-card-body">
+            <h3>Misto quente</h3>
+            <p>Pão francês, apresuntado e mussarela.</p>
+            <div class="produto-price">R$ 8,90</div>
+          </div>
+        </article>
+        <article class="produto-card lightbox-trigger" id="prod-pantera" data-src="assets/prods/lanche_pantera_real.png" data-alt="Pantera">
+          <div class="produto-card-img"><img src="assets/prods/lanche_pantera_real.png" alt="Pantera" loading="lazy" /></div>
+          <div class="produto-card-body">
+            <h3>Pantera</h3>
+            <p>Pão francês, mussarela, apresuntado, tomate e orégano.</p>
+            <div class="produto-price">R$ 10,50</div>
+          </div>
+        </article>
+        <article class="produto-card lightbox-trigger" id="prod-cougar" data-src="assets/prods/lanche_cougar_real.png" data-alt="Cougar">
+          <div class="produto-card-img"><img src="assets/prods/lanche_cougar_real.png" alt="Cougar" loading="lazy" /></div>
+          <div class="produto-card-body">
+            <h3>Cougar</h3>
+            <p>Pão francês, mussarela, ovo, alface e tomate.</p>
+            <div class="produto-price">R$ 12,50</div>
+          </div>
+        </article>
+        <article class="produto-card lightbox-trigger" id="prod-jaguar" data-src="assets/prods/lanche_jaguar_real.png" data-alt="Jaguar">
+          <div class="produto-card-img"><img src="assets/prods/lanche_jaguar_real.png" alt="Jaguar" loading="lazy" /></div>
+          <div class="produto-card-body">
+            <h3>Jaguar</h3>
+            <p>Pão francês, mussarela, ovo, bacon, alface e tomate.</p>
+            <div class="produto-price">R$ 14,50</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-blackhawk">
+          <div class="produto-card-body">
+            <h3>Black Hawk</h3>
+            <p>Pão francês, mussarela, apresuntado, bacon, alface e tomate.</p>
+            <div class="produto-price">R$ 16,50</div>
+          </div>
+        </article>
+      </div>
+      <h3 style="margin:1rem 0;">Adicionais e personalizações</h3>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-ovo">
+          <div class="produto-card-body">
+            <h3>Ovo</h3>
+            <div class="produto-price">R$ 2,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-bacon">
+          <div class="produto-card-body">
+            <h3>Bacon</h3>
+            <div class="produto-price">R$ 3,20</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-apresuntado-2-fatias">
+          <div class="produto-card-body">
+            <h3>Apresuntado (2 fatias)</h3>
+            <div class="produto-price">R$ 3,30</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-mussarela-2-fatias">
+          <div class="produto-card-body">
+            <h3>Mussarela (2 fatias)</h3>
+            <div class="produto-price">R$ 3,50</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="categoria-section reveal" aria-labelledby="cat-paes-salgados">
       <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🍞</div>
-        <h2 id="cat-paes-salgados">Pães e Salgados</h2>
+        <div class="categoria-icon" aria-hidden="true">🥐</div>
+        <h2 id="cat-paes-salgados">Salgados da vitrine</h2>
         <div class="categoria-bar"></div>
       </div>
+      <p style="margin-bottom:1rem;">Sirva-se na vitrine. Produtos por peso sem etiqueta devem ser pesados na balança do autoatendimento.</p>
+      <h3 style="margin:1rem 0;">Salgados grandes (por unidade)</h3>
       <div class="produtos-grid">
-
-        <article class="produto-card lightbox-trigger" id="prod-frances" data-src="assets/prods/pao_frances.png" data-alt="Pão Francês">
-          <div class="produto-card-img">
-            <img src="assets/prods/pao_frances.png" alt="Pão Francês" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-coxinha-com-requeijao">
           <div class="produto-card-body">
-            <h3>Pão Francês</h3>
-            <p>Clássico, crocante e quentinho.</p>
-            <div class="produto-price">R$ 19,50 / Kg</div>
+            <h3>Coxinha com requeijão</h3>
+            <div class="produto-price">R$ 8,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-paes-queijo" data-src="assets/prods/pao_de_queijo.png" data-alt="Pães de Queijo Diversos">
-          <div class="produto-card-img">
-            <img src="assets/prods/pao_de_queijo.png" alt="Pães de Queijo Diversos" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-esfirra-turca">
           <div class="produto-card-body">
-            <h3>Pães de Queijo Diversos</h3>
-            <p>Variedades selecionadas de pão de queijo artesanal.</p>
-            <div class="produto-price">R$ 6,85 / 100g</div>
+            <h3>Esfirra turca</h3>
+            <div class="produto-price">R$ 8,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-focaccia" data-src="assets/prods/focaccia.png" data-alt="Focaccia">
-          <div class="produto-card-img">
-            <img src="assets/prods/focaccia.png" alt="Focaccia" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-enroladinho-de-bauru">
           <div class="produto-card-body">
-            <h3>Focaccia</h3>
-            <p>Massa artesanal italiana com ervas e azeite.</p>
-            <div class="produto-price">R$ 49,90 / Kg</div>
+            <h3>Enroladinho de Bauru</h3>
+            <div class="produto-price">R$ 9,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-salgado-lanche" data-src="assets/prods/salgado_lanche.png" data-alt="Salgado Lanche">
-          <div class="produto-card-img">
-            <img src="assets/prods/salgado_lanche.png" alt="Salgado Lanche (Grande)" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-croissant-de-apresuntado">
           <div class="produto-card-body">
-            <h3>Salgado Lanche (Grande)</h3>
-            <p>Salgados diversos assados, ideais para o seu lanche.</p>
-            <div class="produto-price">R$ 9,90 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-torta-salgada" data-src="assets/prods/torta_salgada_frango.png" data-alt="Torta Salgada de Frango">
-          <div class="produto-card-img">
-            <img src="assets/prods/torta_salgada_frango.png" alt="Torta de Frango (Fatia)" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Torta de Frango (Fatia)</h3>
-            <p>Torta salgada artesanal com recheio cremoso de frango.</p>
-            <div class="produto-price">R$ 14,90 / Un</div>
+            <h3>Croissant de apresuntado</h3>
+            <p>Com queijo.</p>
+            <div class="produto-price">R$ 11,90</div>
           </div>
         </article>
       </div>
-
-      <!-- Outros Pães de Produção Própria -->
-      <div class="avulsos-grid" style="border-top: 1px solid rgba(200,169,110,0.2); padding-top: 1.5rem; margin-top: 1.5rem;">
-        <div class="avulso-item"><span class="avulso-nome">🥖 Pão Australiano</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🌭 Pão de Hot Dog</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🍔 Pão de Hambúrguer</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥔 Pão de Batata</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥪 Pão Ciabatta</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥖 Baguete Clássica</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥖 Mini Baguete</span><span class="avulso-price">R$ 29,90 / Kg</span></div>
-        
-        <!-- Esfihas e Especiais -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">🥟 Esfihas e Especialidades</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Esfiha Aberta</span><span class="avulso-price">R$ 3,99 / Un</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Esfirra Turca</span><span class="avulso-price">R$ 8,90 / Un</span></div>
+      <h3 style="margin:1rem 0;">Salgados coquetel</h3>
+      <div class="produtos-grid">
+        <article class="produto-card lightbox-trigger" id="prod-paes-queijo" data-src="assets/prods/pao_de_queijo.png" data-alt="Pão de queijo">
+          <div class="produto-card-img"><img src="assets/prods/pao_de_queijo.png" alt="Pão de queijo" loading="lazy" /></div>
+          <div class="produto-card-body">
+            <h3>Pão de queijo</h3>
+            <div class="produto-price">R$ 6,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-bolinha-de-queijo">
+          <div class="produto-card-body">
+            <h3>Bolinha de queijo</h3>
+            <div class="produto-price">R$ 7,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-mini-coxinha">
+          <div class="produto-card-body">
+            <h3>Mini coxinha</h3>
+            <div class="produto-price">R$ 7,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-churros-de-doce-de-leite">
+          <div class="produto-card-body">
+            <h3>Churros de doce de leite</h3>
+            <div class="produto-price">R$ 7,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-chipa">
+          <div class="produto-card-body">
+            <h3>Chipa</h3>
+            <div class="produto-price">R$ 8,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-folhado-de-apresuntado-e-queijo">
+          <div class="produto-card-body">
+            <h3>Folhado de apresuntado e queijo</h3>
+            <div class="produto-price">R$ 10,99/100 g</div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 2: Bolos e Doces
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-bolos-doces">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🍰</div>
-        <h2 id="cat-bolos-doces">Bolos e Doces</h2>
-        <div class="categoria-bar"></div>
-      </div>
-      <div class="produtos-grid">
-
-        <article class="produto-card lightbox-trigger" id="prod-muffins" data-src="assets/prods/muffins_hangar.png" data-alt="Muffins">
-          <div class="produto-card-img">
-            <img src="assets/prods/muffins_hangar.png" alt="Muffins Artesanais" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Muffins Artesanais</h3>
-            <div class="produto-price">R$ 5,49 / 100g</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-brownie" data-src="assets/prods/brownie_hangar.png" data-alt="Brownie">
-          <div class="produto-card-img">
-            <img src="assets/prods/brownie_hangar.png" alt="Brownie Aviapão" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Brownie Aviapão</h3>
-            <div class="produto-price">R$ 5,49 / 100g</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-torta-fatia" data-src="assets/prods/torta_banoffee_limao.png" data-alt="Torta Doce Fatia">
-          <div class="produto-card-img">
-            <img src="assets/prods/torta_banoffee_limao.png" alt="Fatia de Torta (Banoffee e Limão)" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Torta Doce Fatia</h3>
-            <p>Deliciosas fatias de Banoffee ou Limão.</p>
-            <div class="produto-price">R$ 14,99 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-donuts" data-src="assets/prods/donuts_hangar.png" data-alt="Donuts">
-          <div class="produto-card-img">
-            <img src="assets/prods/donuts_hangar.png" alt="Donuts Gourmet" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Donuts Gourmet</h3>
-            <div class="produto-price">R$ 10,90 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-bolo-inteiro" data-src="assets/prods/bolo_hangar.png" data-alt="Bolo Recheado Inteiro">
-          <div class="produto-card-img">
-            <img src="assets/prods/bolo_hangar.png" alt="Bolo Recheado Inteiro" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Bolo Recheado Inteiro</h3>
-            <div class="produto-price">R$ 68,00 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-bolo-cafe" data-src="assets/prods/bolo_cafe_hangar.png" data-alt="Bolo de Café">
-          <div class="produto-card-img">
-            <img src="assets/prods/bolo_cafe_hangar.png" alt="Bolo de Café" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Bolo de Café</h3>
-            <div class="produto-price">R$ 39,80 / Kg</div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 3: Lanches Autorais e Hambúrgueres
-    ═══════════════════════════════════════════════════════ -->
     <section class="categoria-section reveal" aria-labelledby="cat-hamburgueres">
       <div class="categoria-header">
         <div class="categoria-icon" aria-hidden="true">🍔</div>
         <h2 id="cat-hamburgueres">Hambúrgueres</h2>
         <div class="categoria-bar"></div>
       </div>
+      <p style="margin-bottom:1rem;">Peça no balcão: de segunda a sexta, das 7h às 17h. Todos levam pão de hambúrguer, hambúrguer, mussarela e molho americano.</p>
       <div class="produtos-grid">
-
-        <article class="produto-card lightbox-trigger" id="prod-xsalada" data-src="assets/prods/x_salada_rua.png" data-alt="X-Salada Aviapão">
-          <div class="produto-card-img">
-            <img src="assets/prods/x_salada_rua.png" alt="X-Salada" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-x-burger">
           <div class="produto-card-body">
-            <h3>X-Salada</h3>
-            <p>Pão artesanal, hambúrguer, queijo, alface, tomate e molho especial.</p>
+            <h3>X Burger</h3>
+            <p>A combinação clássica da casa.</p>
+            <div class="produto-price">R$ 34,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-xegg" data-src="assets/prods/x_egg_rua.png" data-alt="X-Egg Aviapão">
-          <div class="produto-card-img">
-            <img src="assets/prods/x_egg_rua.png" alt="X-Egg" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-x-salada">
           <div class="produto-card-body">
-            <h3>X-Egg</h3>
-            <p>Pão artesanal, hambúrguer, queijo, ovo e molho especial da casa.</p>
+            <h3>X Salada</h3>
+            <p>Com alface e tomate.</p>
+            <div class="produto-price">R$ 37,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-xbacon" data-src="assets/prods/x_bacon_rua.png" data-alt="X-Bacon Aviapão">
-          <div class="produto-card-img">
-            <img src="assets/prods/x_bacon_rua.png" alt="X-Bacon" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-x-egg">
           <div class="produto-card-body">
-            <h3>X-Bacon</h3>
-            <p>Pão artesanal, hambúrguer, queijo, bacon crocante e molho especial.</p>
+            <h3>X Egg</h3>
+            <p>Com ovo.</p>
+            <div class="produto-price">R$ 38,90</div>
           </div>
         </article>
-
+        <article class="produto-card" id="prod-x-bacon">
+          <div class="produto-card-body">
+            <h3>X Bacon</h3>
+            <p>Com bacon, alface e tomate.</p>
+            <div class="produto-price">R$ 41,90</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-x-egg-bacon">
+          <div class="produto-card-body">
+            <h3>X Egg Bacon</h3>
+            <p>Com ovo, bacon, alface e tomate.</p>
+            <div class="produto-price">R$ 45,90</div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 2: LANCHES AUTORAIS
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-autorais">
+    <section class="categoria-section reveal" aria-labelledby="cat-bolos-doces">
       <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">✈️</div>
-        <h2 id="cat-autorais">Lanches Autorais</h2>
+        <div class="categoria-icon" aria-hidden="true">🍰</div>
+        <h2 id="cat-bolos-doces">Doces e confeitaria</h2>
         <div class="categoria-bar"></div>
       </div>
-      <p style="color:rgba(255,255,255,0.5); font-size:0.85rem; margin-bottom:1.5rem; font-style:italic;">
-        Criações exclusivas batizadas com nomes dos heróis da aviação 🚁
-      </p>
+      <p style="margin-bottom:1rem;">Escolha na vitrine e sirva-se. Se o produto não estiver etiquetado, pese na balança do autoatendimento.</p>
       <div class="produtos-grid">
-
-        <article class="produto-card lightbox-trigger" id="prod-fennec" data-src="assets/prods/lanche_fennec_real.png" data-alt="Fennec">
-          <div class="produto-card-img">
-            <img src="assets/prods/lanche_fennec_real.png" alt="Lanche Fennec" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-sonho">
           <div class="produto-card-body">
-            <h3>Fennec</h3>
-            <p style="font-style: italic; font-size: 0.85rem; color: #c8a96e; margin-bottom: 0.5rem;">"Leve, rápido e letal"</p>
-            <p>Pão francês, mussarela e requeijão.</p>
+            <h3>Sonho</h3>
+            <div class="produto-price">R$ 4,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-bomba">
+          <div class="produto-card-body">
+            <h3>Bomba</h3>
+            <div class="produto-price">R$ 5,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-carolina">
+          <div class="produto-card-body">
+            <h3>Carolina</h3>
+            <div class="produto-price">R$ 5,99/100 g</div>
+          </div>
+        </article>
+      </div>
+      <h3 style="margin:1rem 0;">Tortas doces</h3>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-torta-de-limao">
+          <div class="produto-card-body">
+            <h3>Torta de limão</h3>
+            <div class="produto-price">R$ 6,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-banoffee">
+          <div class="produto-card-body">
+            <h3>Banoffee</h3>
+            <div class="produto-price">R$ 6,99/100 g</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="categoria-section reveal" aria-labelledby="cat-tradicionais-porcoes">
+      <div class="categoria-header">
+        <div class="categoria-icon" aria-hidden="true">🍽️</div>
+        <h2 id="cat-tradicionais-porcoes">Tortas, lanches naturais e refeições</h2>
+        <div class="categoria-bar"></div>
+      </div>
+      <p style="margin-bottom:1rem;">Refeições e porções somente durante o atendimento com equipe: de segunda a sexta, das 7h às 17h.</p>
+      <h3 style="margin:1rem 0;">Tortas salgadas e naturais</h3>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-natural-de-frango">
+          <div class="produto-card-body">
+            <h3>Natural de frango</h3>
+            <div class="produto-price">R$ 3,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-natural-de-apresuntado-e-queijo">
+          <div class="produto-card-body">
+            <h3>Natural de apresuntado e queijo</h3>
+            <div class="produto-price">R$ 3,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-torta-fria-de-frango">
+          <div class="produto-card-body">
+            <h3>Torta fria de frango</h3>
+            <div class="produto-price">R$ 5,99/100 g</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-empadao">
+          <div class="produto-card-body">
+            <h3>Empadão</h3>
+            <div class="produto-price">R$ 5,99/100 g</div>
+          </div>
+        </article>
+      </div>
+      <h3 style="margin:1rem 0;">Refeições e porções (por unidade)</h3>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-batata-frita-pequena-100-g">
+          <div class="produto-card-body">
+            <h3>Batata frita pequena (100 g)</h3>
             <div class="produto-price">R$ 7,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-pantera" data-src="assets/prods/lanche_pantera_real.png" data-alt="Pantera">
-          <div class="produto-card-img">
-            <img src="assets/prods/lanche_pantera_real.png" alt="Lanche Pantera" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-batata-frita-media-200-g">
           <div class="produto-card-body">
-            <h3>Pantera</h3>
-            <p style="font-style: italic; font-size: 0.85rem; color: #c8a96e; margin-bottom: 0.5rem;">"Versatilidade, multiemprego"</p>
-            <p>Pão francês, mussarela, apresuntado, tomate e orégano.</p>
-            <div class="produto-price">R$ 9,90</div>
+            <h3>Batata frita média (200 g)</h3>
+            <div class="produto-price">R$ 14,90</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-cougar" data-src="assets/prods/lanche_cougar_real.png" data-alt="Cougar">
-          <div class="produto-card-img">
-            <img src="assets/prods/lanche_cougar_real.png" alt="Lanche Cougar" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-ovos-mexidos">
           <div class="produto-card-body">
-            <h3>Cougar</h3>
-            <p style="font-style: italic; font-size: 0.85rem; color: #c8a96e; margin-bottom: 0.5rem;">"Trator de asas rotativas"</p>
-            <p>Pão francês, mussarela, ovo, tomate e alface.</p>
-            <div class="produto-price">R$ 11,50</div>
+            <h3>Ovos mexidos</h3>
+            <div class="produto-price">R$ 12,00</div>
           </div>
         </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-jaguar" data-src="assets/prods/lanche_jaguar_real.png" data-alt="Jaguar">
-          <div class="produto-card-img">
-            <img src="assets/prods/lanche_jaguar_real.png" alt="Lanche Jaguar" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
+        <article class="produto-card" id="prod-tapioca-de-frango">
           <div class="produto-card-body">
-            <h3>Jaguar</h3>
-            <p style="font-style: italic; font-size: 0.85rem; color: #c8a96e; margin-bottom: 0.5rem;">"Para grandes problemas, grandes soluções"</p>
-            <p>Pão francês, mussarela, ovo, bacon, tomate e alface.</p>
-            <div class="produto-price">R$ 13,90</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-blackhawk" data-src="assets/prods/lanche_blackhawk_real.png" data-alt="Black Hawk">
-          <div class="produto-card-img">
-            <img src="assets/prods/lanche_blackhawk_real.png" alt="Lanche Black Hawk" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Black Hawk</h3>
-            <p style="font-style: italic; font-size: 0.85rem; color: #c8a96e; margin-bottom: 0.5rem;">"A máquina de guerra"</p>
-            <p>Pão australiano, queijo minas derretido, apresuntado, bacon, tomate e alface.</p>
+            <h3>Tapioca de frango</h3>
             <div class="produto-price">R$ 15,90</div>
           </div>
         </article>
-
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 4: Lanches Tradicionais e Porções
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-tradicionais-porcoes">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🍟</div>
-        <h2 id="cat-tradicionais-porcoes">Lanches Tradicionais e Porções</h2>
-        <div class="categoria-bar"></div>
-      </div>
-      <div class="produtos-grid">
-
-        <article class="produto-card lightbox-trigger" id="prod-misto" data-src="assets/prods/misto_hangar.png" data-alt="Misto Quente">
-          <div class="produto-card-img">
-            <img src="assets/prods/misto_hangar.png" alt="Misto Quente" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Misto Quente</h3>
-            <div class="produto-price">R$ 9,00 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-batata-g" data-src="assets/prods/batata_frita.jpg" data-alt="Batata Frita Grande">
-          <div class="produto-card-img">
-            <img src="assets/prods/batata_frita.jpg" alt="Porção de Batata Frita Grande" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Porção de Batata Frita Grande</h3>
-            <div class="produto-price">R$ 23,34 / Un</div>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="avulsos-grid" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; margin-top: 1.5rem;">
-        <div class="avulso-item"><span class="avulso-nome">🧈 Pão com Manteiga</span><span class="avulso-price">R$ 3,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥩 Pão com Mortadela</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥚 Pão com Ovo</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🧀 Pão com Queijo e Ovo</span><span class="avulso-price">R$ 9,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🥛 Pão com Requeijão</span><span class="avulso-price">R$ 6,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">🍯 Salame com Mel</span><span class="avulso-price">R$ 12,50</span></div>
-        
-        <!-- Pratos de Ovos e Especiais -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">🍳 Pratos de Ovos e Especiais</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Omelete Completo</span><span class="avulso-price">R$ 12,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Ovos Mexidos</span><span class="avulso-price">R$ 12,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Crepioca</span><span class="avulso-price">R$ 18,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Tapioca Recheada</span><span class="avulso-price">R$ 18,00</span></div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 5: Pizzas Artesanais
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-pizzas">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🍕</div>
-        <h2 id="cat-pizzas">Pizzas Artesanais</h2>
-        <div class="categoria-bar"></div>
-      </div>
-
-      <div class="avulsos-grid">
-        <!-- Tradicionais -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-bottom: 2px solid var(--accent); margin-bottom: 1rem; padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center;">
-          <span style="color: #fff; font-family: var(--font-heading); font-size: 1.1rem; text-transform: uppercase;">Tradicionais</span>
-          <span style="color: var(--accent); font-weight: bold; font-family: var(--font-heading);">R$ 39,90</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Muçarela</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Calabresa</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Portuguesa</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Bacon com Milho</span></div>
-
-        <!-- Saudáveis -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-bottom: 2px solid var(--accent); margin: 2rem 0 1rem; padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center;">
-          <span style="color: #fff; font-family: var(--font-heading); font-size: 1.1rem; text-transform: uppercase;">Saudáveis</span>
-          <span style="color: var(--accent); font-weight: bold; font-family: var(--font-heading);">R$ 38,90</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Brócolis com Bacon</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Abobrinha com Parmesão</span></div>
-
-        <!-- Premium -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-bottom: 2px solid var(--accent); margin: 2rem 0 1rem; padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center;">
-          <span style="color: #fff; font-family: var(--font-heading); font-size: 1.1rem; text-transform: uppercase;">Premium</span>
-          <span style="color: var(--accent); font-weight: bold; font-family: var(--font-heading);">R$ 42,90</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Marguerita</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Quatro Queijos</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Tomate Seco com Rúcula</span></div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 6: Cafeteria e Bebidas Quentes
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-cafeteria">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">☕</div>
-        <h2 id="cat-cafeteria">Cafeteria e Bebidas Quentes</h2>
-        <div class="categoria-bar"></div>
-      </div>
-      
-      <!-- Itens com Foto -->
-      <div class="produtos-grid" style="margin-bottom: 2rem;">
-        <article class="produto-card lightbox-trigger" id="prod-cappuccino" data-src="assets/prods/cappuccino_hangar.png" data-alt="Cappuccino">
-          <div class="produto-card-img">
-            <img src="assets/prods/cappuccino_hangar.png" alt="Polo Cappuccino 200ml" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Polo Cappuccino 200ml</h3>
-            <div class="produto-price">R$ 10,00 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-cafe-gelado" data-src="assets/prods/cafe_gelado_hangar.png" data-alt="Café Gelado">
-          <div class="produto-card-img">
-            <img src="assets/prods/cafe_gelado_hangar.png" alt="Café Gelado 300ml" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Café Gelado 300ml</h3>
-            <div class="produto-price">R$ 12,90 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-frape" data-src="assets/prods/frape_hangar.png" data-alt="Frapê">
-          <div class="produto-card-img">
-            <img src="assets/prods/frape_hangar.png" alt="Frapê" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Frapê</h3>
-            <div class="produto-price">R$ 15,90 / Un</div>
-          </div>
-        </article>
-
-        <article class="produto-card lightbox-trigger" id="prod-cha-matte" data-src="assets/prods/cha_matte_hangar.png" data-alt="Chá Matte">
-          <div class="produto-card-img">
-            <img src="assets/prods/cha_matte_hangar.png" alt="Chá Matte 300ml" loading="lazy"
-              onerror="this.parentElement.style.background='#2a2a2b'; this.style.display='none';" />
-          </div>
-          <div class="produto-card-body">
-            <h3>Chá Matte 300ml</h3>
-            <div class="produto-price">R$ 5,90 / Un</div>
-          </div>
-        </article>
-      </div>
-
-      <div class="avulsos-grid" style="border-top: 1px solid rgba(200,169,110,0.2); padding-top: 1.5rem;">
-        <!-- Linha Polo Cafés -->
-        <div class="avulso-item"><span class="avulso-nome">Polo Café Forte 80ml</span><span class="avulso-price">R$ 4,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Café Suave 80ml</span><span class="avulso-price">R$ 4,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Café com Leite 200ml</span><span class="avulso-price">R$ 6,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Pingado 200ml</span><span class="avulso-price">R$ 6,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Cappuccino Avelã 200ml</span><span class="avulso-price">R$ 12,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Mocaccino 200ml</span><span class="avulso-price">R$ 11,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Polo Chocolate Quente 200ml</span><span class="avulso-price">R$ 9,00</span></div>
-        
-        <!-- Chás e Bebidas Especiais -->
-        <div class="avulso-item"><span class="avulso-nome">Chá Matte Copo 300ml</span><span class="avulso-price">R$ 5,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Garrafa Chá Matte 300ml</span><span class="avulso-price">R$ 6,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Chai Latte Especial</span><span class="avulso-price">R$ 12,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Chá Matte Refil</span><span class="avulso-price">R$ 15,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Café Coado 180ml</span><span class="avulso-price">R$ 4,97</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Café com Leite Tradicional 200ml</span><span class="avulso-price">R$ 6,94</span></div>
-      </div>
-    </section>
-
-
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 7: Bebidas Geladas e Sucos
-    ═══════════════════════════════════════════════════════ -->
     <section class="categoria-section reveal" aria-labelledby="cat-bebidas-geladas">
       <div class="categoria-header">
         <div class="categoria-icon" aria-hidden="true">🥤</div>
-        <h2 id="cat-bebidas-geladas">Bebidas Geladas e Sucos</h2>
+        <h2 id="cat-bebidas-geladas">Cervejas e bebidas geladas</h2>
         <div class="categoria-bar"></div>
       </div>
-
-      <div class="avulsos-grid">
-        <!-- Águas -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">💧 Águas Minerais</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Água Mineral sem Gás 500ml</span><span class="avulso-price">R$ 5,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Água Mineral com Gás 500ml</span><span class="avulso-price">R$ 5,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Água Mineral sem Gás 1,5L</span><span class="avulso-price">R$ 9,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Água Mineral com Gás 1,5L</span><span class="avulso-price">R$ 9,00</span></div>
-
-        <!-- Refrigerantes -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">🥤 Refrigerantes</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola Lata 350ml</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola sem Açúcar Lata 350ml</span><span class="avulso-price">R$ 7,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola PET 600ml / Zero 600ml</span><span class="avulso-price">R$ 9,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola PET 1L</span><span class="avulso-price">R$ 12,30</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola PET 1,5L</span><span class="avulso-price">R$ 13,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola sem Açúcar PET 1,5L</span><span class="avulso-price">R$ 14,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola PET 2L</span><span class="avulso-price">R$ 16,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Coca-Cola sem Açúcar PET 2L</span><span class="avulso-price">R$ 17,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraná Antarctica Lata 350ml</span><span class="avulso-price">R$ 7,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraná Antarctica Zero Lata 350ml</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraná Antarc. 600ml / sem Açúcar</span><span class="avulso-price">R$ 8,50 / R$ 8,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraná Antarc. PET 1,5L / Zero 1,5L</span><span class="avulso-price">R$ 13,90 / R$ 14,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraná Antarc. PET 2L / Zero 2L</span><span class="avulso-price">R$ 14,50 / R$ 15,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Sprite Lata 350ml / sem Açúcar</span><span class="avulso-price">R$ 6,50 / R$ 7,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Sprite Fresh Lemon 510ml / 1,5L</span><span class="avulso-price">R$ 8,50 / R$ 12,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Fanta Laranja / Guaraná Lata 350ml</span><span class="avulso-price">R$ 6,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Fanta Laranja 600ml</span><span class="avulso-price">R$ 9,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Schweppes Citrus Lata 350ml</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Soda Limonada Antarctica Lata 350m</span><span class="avulso-price">R$ 7,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Soda Italiana 300ml</span><span class="avulso-price">R$ 11,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Kuat Guaraná Lata 350ml</span><span class="avulso-price">R$ 6,50</span></div>
-
-        <!-- Guaraviton -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">⚡ Guaraviton e Naturais</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Guaraviton (Catuaba, Gengibre, Açaí) 500ml</span><span class="avulso-price">R$ 5,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Suco de Laranja Natural 300ml</span><span class="avulso-price">R$ 12,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Suco de Acerola Natural 300ml</span><span class="avulso-price">R$ 13,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Vitamina de Banana com Aveia 300ml</span><span class="avulso-price">R$ 8,90</span></div>
-
-        <!-- Chopps -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">🍺 Chopps Artesanais</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Chopp Pilsen 330ml / 500ml</span><span class="avulso-price">R$ 8,90 / R$ 14,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Chopp Witbier 330ml / 500ml</span><span class="avulso-price">R$ 11,90 / R$ 22,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Chopp Fruit Lager Caju 330ml / 500ml</span><span class="avulso-price">R$ 11,90 / R$ 16,90</span></div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 8: Laticínios e Iogurtes
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-laticinios">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🥛</div>
-        <h2 id="cat-laticinios">Laticínios e Iogurtes</h2>
-        <div class="categoria-bar"></div>
-      </div>
-
-      <div class="avulsos-grid">
-        <!-- Iogurtes -->
-        <div class="avulso-item"><span class="avulso-nome">Iogurte Morango Comevap 180g</span><span class="avulso-price">R$ 3,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Iogurte Tutti-Frutti Yuc Mix 180g</span><span class="avulso-price">R$ 3,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Iogurte Natural Integral 170g</span><span class="avulso-price">R$ 4,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Iogurte Desnatado com Mel 170g</span><span class="avulso-price">R$ 4,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Iogurte Morango Copo 170g</span><span class="avulso-price">R$ 5,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Leite Fermentado Comevap 170g</span><span class="avulso-price">R$ 4,10</span></div>
-
-        <!-- Shakes e Proteínas -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">💪 Shakes e Proteínas (Whey)</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">YoPRO UHT (Vários sabores) 15g Proteína</span><span class="avulso-price">R$ 10,90</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Piracanjuba Whey (Vários sabores) 15g Prot.</span><span class="avulso-price">R$ 7,00</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Piracanjuba Whey 23g Proteína</span><span class="avulso-price">R$ 8,00</span></div>
-
-        <!-- Achocolatados e Variados -->
-        <div class="avulso-item" style="grid-column: 1 / -1; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 0.5rem; justify-content: center;">
-          <span style="color: var(--accent); font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;">🍫 Achocolatados e Variados</span>
-        </div>
-        <div class="avulso-item"><span class="avulso-nome">Leite com Achocolatado 300ml</span><span class="avulso-price">R$ 6,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Bebida Láctea Nescau UHT 180ml</span><span class="avulso-price">R$ 4,20</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Bebida Láctea Danette 200ml</span><span class="avulso-price">R$ 4,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Toddynho Levinho 200ml</span><span class="avulso-price">R$ 4,50</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Toddynho Tradicional 200ml</span><span class="avulso-price">R$ 5,15</span></div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 9: Frios e Queijos (Pesados na hora)
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-frios">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🧀</div>
-        <h2 id="cat-frios">Frios e Queijos</h2>
-        <div class="categoria-bar"></div>
-      </div>
-
-      <div class="avulsos-grid">
-        <div class="avulso-item"><span class="avulso-nome">Mortadela Tradicional / Defumada</span><span class="avulso-price">R$ 19,90 / R$ 24,90 (Kg)</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Presunto Cozido</span><span class="avulso-price">R$ 48,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Queijo Muçarela</span><span class="avulso-price">R$ 59,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Queijo Minas Frescal</span><span class="avulso-price">R$ 68,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Queijo Parmesão</span><span class="avulso-price">R$ 72,91 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Queijo Gorgonzola</span><span class="avulso-price">R$ 142,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Salame Italiano</span><span class="avulso-price">R$ 109,90 / Kg</span></div>
-        <div class="avulso-item"><span class="avulso-nome">Salame Ceratti Defumado 100g</span><span class="avulso-price">R$ 26,90 / Un</span></div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 10: Mini Mercearia e Conveniência
-    ═══════════════════════════════════════════════════════ -->
-    <!-- ══════════════════════════════════════════════════════
-         CATEGORIA 10: Mini Mercearia e Conveniência
-    ═══════════════════════════════════════════════════════ -->
-    <section class="categoria-section reveal" aria-labelledby="cat-mercearia">
-      <div class="categoria-header">
-        <div class="categoria-icon" aria-hidden="true">🛒</div>
-        <h2 id="cat-mercearia">Mini Mercearia e Conveniência</h2>
-        <div class="categoria-bar"></div>
-      </div>
-
-      <div class="glass" style="padding: 2rem; border-radius: var(--radius); border: 1px solid var(--metal-border);">
-        <p style="color: var(--accent); font-family: var(--font-heading); font-size: 0.9rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 2rem; text-align: center;">
-          ⛽ Itens essenciais para sua despensa e casa
-        </p>
-        
-        <div class="mercearia-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem;">
-          
-          <!-- Alimentação / Despensa -->
-          <div>
-            <h3 style="font-size: 1rem; color: #fff; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">🥫 Alimentação e Despensa</h3>
-            <div class="avulsos-grid" style="grid-template-columns: 1fr;">
-              <div class="avulso-item"><span class="avulso-nome">Goma de Tapioca Pronta Da Terrinha 1kg</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Achocolatado em Pó Toddy Original 370g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Pipoca Yoki (Manteiga, Bacon, Presunto)</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Catchup Cepera PET 400g Tradicional</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Maionese Hellmann's 250g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Farofa Yoki Caseirissima 200g Cebola</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Farinha de Trigo Renata (Integral / Especial)</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Leite Integral Italac 1L</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Fermento em Pó Dr. Benta 100g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Mistura para Bolo Italac 400g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Gelatina Uva Dr. Oetker 20g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Chocolate Quente em Pó Altezze 200g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Vinagre de Álcool Vitalia 750ml</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Sal Grosso Cisne / Lebre 1kg</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Macarrão Dona Benta com Ovos 500g</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Água Mineral 20L Maxi Água</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Óleo de Soja 900ml</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Carvão Arco-Íris 2,5kg</span><span class="avulso-price">✔</span></div>
-            </div>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-agua-sem-gas-500-ml">
+          <div class="produto-card-body">
+            <h3>Água sem gás (500 ml)</h3>
+            <div class="produto-price">R$ 5,50</div>
           </div>
-
-          <!-- Higiene e Limpeza -->
-          <div>
-            <h3 style="font-size: 1rem; color: #fff; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">🧼 Higiene e Limpeza</h3>
-            <div class="avulsos-grid" style="grid-template-columns: 1fr;">
-              <div class="avulso-item"><span class="avulso-nome">Sabão / Sabonete / Amaciante</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Papel Higiênico VIP 4 rolos</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Creme Dental / Band-Aid</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Saco de lixo / Toalha de papel</span><span class="avulso-price">✔</span></div>
-              <div class="avulso-item"><span class="avulso-nome">Guardanapo / Detergente em pó</span><span class="avulso-price">✔</span></div>
-            </div>
+        </article>
+        <article class="produto-card" id="prod-agua-com-gas-500-ml">
+          <div class="produto-card-body">
+            <h3>Água com gás (500 ml)</h3>
+            <div class="produto-price">R$ 5,50</div>
           </div>
+        </article>
+        <article class="produto-card" id="prod-sprite-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Sprite lata (350 ml)</h3>
+            <div class="produto-price">R$ 6,50</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-sprite-zero-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Sprite Zero lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,00</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-coca-cola-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Coca-Cola lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,50</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-guarana-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Guaraná lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,50</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-coca-cola-zero-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Coca-Cola Zero lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,90</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-guarana-zero-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Guaraná Zero lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,90</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-eisenbahn-lata-350-ml">
+          <div class="produto-card-body">
+            <h3>Eisenbahn lata (350 ml)</h3>
+            <div class="produto-price">R$ 7,90</div>
+          </div>
+        </article>
+        <article class="produto-card" id="prod-suco-natural-de-laranja-300-ml">
+          <div class="produto-card-body">
+            <h3>Suco natural de laranja (300 ml)</h3>
+            <div class="produto-price">R$ 9,90</div>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        </div>
+    <section class="categoria-section reveal" aria-labelledby="cat-sorvetes">
+      <div class="categoria-header">
+        <div class="categoria-icon" aria-hidden="true">🍨</div>
+        <h2 id="cat-sorvetes">Sorvetes</h2>
+        <div class="categoria-bar"></div>
+      </div>
+      <p style="margin-bottom:1rem;">Sirva-se, pese, gere a etiqueta na balança e pague no autoatendimento.</p>
+      <div class="produtos-grid">
+        <article class="produto-card" id="prod-sorvete-sabores-diversos">
+          <div class="produto-card-body">
+            <h3>Sorvete (sabores diversos)</h3>
+            <div class="produto-price">R$ 8,49/100 g</div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Rodapé Final -->
     <div class="text-center" style="padding: 4rem 1rem 6rem;">
       <p style="color:rgba(255,255,255,0.6); font-size: 1.1rem; max-width: 650px; margin: 0 auto 2.5rem; line-height: 1.6;">
-        "Estes são apenas nossos destaques! Venha nos visitar e conheça nossa linha completa de pães, biscoitos, sorvetes, vinhos e muito mais."
+        Para encomendas, kits ou buffet, consulte as páginas Padocatel e Buffet ou fale com a Aviapão pelo WhatsApp.
       </p>
       <a
         href="https://wa.me/5512996167979?text=Ol%C3%A1%21+Gostaria+de+fazer+um+pedido+do+card%C3%A1pio+padr%C3%A3o."
